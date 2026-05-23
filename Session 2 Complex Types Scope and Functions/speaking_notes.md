@@ -14,10 +14,10 @@ DO this on the board in a sort of rapid fire format if we can:
 
 Review anaotomy of different parts of the code
 
-variable - use to store and recalll information as we need to
-if else - condition in program flow to either do one thing or another? Ask where we have seen this so far? input/state validation
-while -> loop to continue executing a part of code while a condition is true
-functions -> resuable block of code instructions to accomplish something. Ask what function we used most prominently last week? hint we used it to validate the state of our program as we stepped through it - print
+- variable - use to store and recalll information as we need to
+- if else - condition in program flow to either do one thing or another? Ask where we have seen this so far? input/state validation
+- while -> loop to continue executing a part of code while a condition is true
+- functions -> resuable block of code instructions to accomplish something. Ask what function we used most prominently last week? hint we used it to validate the state of our program as we stepped through it - print
 
 Take a moment to get everyone registered with python online -> https://www.online-python.com/pyodide
 
@@ -28,7 +28,7 @@ Note everyone will need to be a bit more aware of some of the syntax of python s
 
 ### 1_01
 
-infinite loop issue -> increment  the counter
+infinite loop issue -> increment the counter
 
 ### 1_02
 
@@ -55,7 +55,7 @@ Notice that we can have functions for doing things, checking data, or evaluating
 ### 2_01
 
 what are the functions present in this example?
-  
+
 - print
 - greet
 
@@ -125,7 +125,6 @@ how many variables woulld we have if I had 30 students?
 what about if I wanted to add another piece of information do define them
 
 ### 4_02
-
 
 ### 4_03
 
